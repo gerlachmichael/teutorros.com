@@ -58,11 +58,11 @@ h2{font-size:clamp(32px,4vw,46px);margin-bottom:16px}
 @media(max-width:480px){.songs li{grid-template-columns:104px 1fr;gap:2px 16px}.songs b{font-size:23px}.songs span{gap:0 16px}nav{gap:0 16px;font-size:16px}}
 .kachel{display:grid;place-items:center;aspect-ratio:1;background:linear-gradient(#2b393d,#5d7178);color:#f1f2ee;text-decoration:none;font:400 30px/1 Federo,Georgia,serif}
 .neu{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:20px 48px;align-items:center;margin-top:28px}
-.neu .kachel{font-size:72px}
+.neu .bild img{display:block;width:100%;height:auto}
 .neu h3{font-size:clamp(30px,3.4vw,40px);margin-bottom:12px}
 .neu p{margin:0}
 .songs .kachel{display:grid}
-@media(max-width:640px){.neu{grid-template-columns:1fr}.neu .kachel{aspect-ratio:16/9}}
+@media(max-width:640px){.neu{grid-template-columns:1fr}}
 .solo{color:var(--link);font-size:20px;line-height:44px}
 .ort{display:grid;grid-template-columns:1fr 1.5fr;gap:12px 56px}
 @media(max-width:760px){.ort{grid-template-columns:1fr}}
@@ -78,14 +78,14 @@ footer h2{font-size:30px;margin-bottom:10px}
 <h1>Teutorros</h1><p>Andre Hundt und Michael Gerlach machen Deutschrock in Herne.</p></div></div>
 <main>
 <section id="neuigkeiten"><div class="in"><h2>Neuigkeiten</h2>
-<div class="neu"><a class="kachel" href="https://www.youtube.com/watch?v=lVMTbDx021I" tabindex="-1" aria-hidden="true">Hello</a><div><h3>Unser neues Lied „Hello“</h3>
+<div class="neu"><a class="bild" href="https://www.youtube.com/watch?v=lVMTbDx021I" tabindex="-1" aria-hidden="true"><img src="cover-hello.jpg" alt="Cover Hello" width="1000" height="1000" decoding="async"></a><div><h3>Unser neues Lied „Hello“</h3>
 <p>„Hello“ ist da. Ihr könnt es ab sofort auf YouTube hören.</p>
 <p><a class="solo" href="https://www.youtube.com/watch?v=lVMTbDx021I">„Hello“ auf YouTube ansehen</a></p></div></div>
 </div></section>
 <section id="teutorros"><div class="in"><h2>Unsere Songs</h2>
 <p>In „Frei sein!“ geht es um vermisste Freiheit. „Für meinen Freund“ erinnert an einen geliebten Menschen.</p>
 <ul class="songs" id="tlist">
-<li><a class="c kachel" href="https://www.youtube.com/watch?v=lVMTbDx021I" tabindex="-1" aria-hidden="true">Hello</a><b>Hello</b><span><a href="https://www.youtube.com/watch?v=lVMTbDx021I" aria-label="Hello auf YouTube">YouTube</a></span></li>
+<li><a class="c" href="https://www.youtube.com/watch?v=lVMTbDx021I" tabindex="-1" aria-hidden="true"><img src="cover-hello.jpg" alt="Cover Hello" width="1000" height="1000" loading="lazy" decoding="async"></a><b>Hello</b><span><a href="https://www.youtube.com/watch?v=lVMTbDx021I" aria-label="Hello auf YouTube">YouTube</a></span></li>
 <li><a class="c" href="https://www.youtube.com/watch?v=QQvnna5foHE" tabindex="-1" aria-hidden="true"><img src="cover-frei-sein.jpg" alt="Cover Frei sein!" width="480" height="480" loading="lazy" decoding="async"></a><b>Frei sein!</b><span><a href="https://www.youtube.com/watch?v=QQvnna5foHE" aria-label="Frei sein! auf YouTube">YouTube</a><a href="https://open.spotify.com/album/2LpCGhZhwFrtlU9W7Cg8X7" aria-label="Frei sein! auf Spotify">Spotify</a><a href="https://music.amazon.de/albums/B09NWHLHZX" aria-label="Frei sein! auf Amazon Music">Amazon Music</a></span></li>
 <li><a class="c" href="https://www.youtube.com/watch?v=NoIc0EhZqhk" tabindex="-1" aria-hidden="true" style="background:#50293e"><img src="cover-seven.jpg" alt="Cover Seven" width="480" height="480" loading="lazy" decoding="async"></a><b>Seven</b><span><a href="https://www.youtube.com/watch?v=NoIc0EhZqhk" aria-label="Seven auf YouTube">YouTube</a></span></li>
 <li><a class="c" href="https://www.youtube.com/watch?v=ExAGQ1fIH2k" tabindex="-1" aria-hidden="true"><img src="cover-the-way.jpg" alt="Cover The Way" width="480" height="480" loading="lazy" decoding="async"></a><b>The Way</b><span><a href="https://www.youtube.com/watch?v=ExAGQ1fIH2k" aria-label="The Way auf YouTube">YouTube</a></span></li>
